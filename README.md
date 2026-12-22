@@ -1,16 +1,70 @@
 ## Hi there 👋
 
-<!--
-**Cephus254/Cephus254** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/Cephus254">
+    <img src="assets/hero-banner.png" alt="Founder + JavaScript Hero Banner" width="100%" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+## ⚡ Featured Work & Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Cephus254/motion-canvas">
+        <img src="assets/card-motion-canvas.png" alt="Motion Canvas" width="100%" />
+      </a>
+      <h3>Motion Canvas</h3>
+      <p>Dynamic programmatic video generator.</p>
+      <code>Open Source</code>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Cephus254/devforge">
+        <img src="assets/card-devforge.png" alt="DevForge" width="100%" />
+      </a>
+      <h3>DevForge</h3>
+      <p>AI-assisted code builder and deployment toolkit.</p>
+      <code>Next.js</code>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Cephus254/webcore-ui">
+        <img src="assets/card-webcore-ui.png" alt="WebCore UI" width="100%" />
+      </a>
+      <h3>WebCore UI</h3>
+      <p>High-performance Tailwind component library.</p>
+      <code>TypeScript</code>
+    </td>
+  </tr>
+</table>
+
+## Tech Stack & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=2dd4bf" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=2dd4bf" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=2dd4bf" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=2dd4bf" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=2dd4bf" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=2dd4bf" alt="Python" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=2dd4bf" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2dd4bf" alt="Docker" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=2dd4bf" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazonaws&logoColor=2dd4bf" alt="AWS" />
+</p>
+
+## Dynamic GitHub Stat widgets
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api?username=Cephus254&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" width="100%" />
+    </td>
+    <td width="33%" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cephus254&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" width="100%" />
+    </td>
+    <td width="33%" valign="top">
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Cephus254&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" width="100%" />
+    </td>
+  </tr>
+</table>
+
