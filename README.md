@@ -1,8 +1,8 @@
-## Hi there 👋🏽 
+## Hi there , I am Cephus 👋🏽
 
 <p align="center">
   <a href="https://github.com/Cephus254">
-    <img src="assets/hero-banner.png" alt="Founder + JavaScript Hero Banner" width="100%" />
+    <img src="assets/hero-banner.png" alt="Cephus - Full-Stack Developer Am in training though 🙃" width="100%" />
   </a>
 </p>
 
@@ -75,6 +75,6 @@
 
   - 🛠️ Focus: Full-stack web apps, APIs, and clean UI
   - 🌍 Location: Nairobi, Kenya (EAT)
-  - 📫 Reach out: [GitHub](https://github.com/Cephus254) · [Email](mailto:you@example.com)
+  - 📫 Reach out: [GitHub](https://github.com/Cephus254) · [Email](mailto: amenyacephus32@gmail.com.)
 
 </details>
