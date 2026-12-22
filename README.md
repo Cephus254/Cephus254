@@ -68,3 +68,13 @@
   </tr>
 </table>
 
+<details>
+  <summary><strong>📌 Quick Bio & Links</strong></summary>
+
+  <br/>
+
+  - 🛠️ Focus: Full-stack web apps, APIs, and clean UI
+  - 🌍 Location: Nairobi, Kenya (EAT)
+  - 📫 Reach out: [GitHub](https://github.com/Cephus254) · [Email](mailto:you@example.com)
+
+</details>
